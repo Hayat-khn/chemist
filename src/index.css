@@ -1,0 +1,113 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 200 20% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 20% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 20% 10%;
+
+    --primary: 168 76% 36%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 168 30% 94%;
+    --secondary-foreground: 168 60% 25%;
+
+    --muted: 200 15% 95%;
+    --muted-foreground: 200 10% 45%;
+
+    --accent: 168 50% 90%;
+    --accent-foreground: 168 70% 25%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 15% 88%;
+    --input: 200 15% 88%;
+    --ring: 168 76% 36%;
+
+    --radius: 0.75rem;
+
+    --sidebar-background: 168 50% 12%;
+    --sidebar-foreground: 168 10% 95%;
+    --sidebar-primary: 168 76% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 168 40% 20%;
+    --sidebar-accent-foreground: 168 10% 95%;
+    --sidebar-border: 168 30% 18%;
+    --sidebar-ring: 168 76% 50%;
+
+    --success: 142 76% 36%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 92% 50%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 89% 48%;
+    --info-foreground: 0 0% 100%;
+  }
+
+  .dark {
+    --background: 200 20% 8%;
+    --foreground: 0 0% 95%;
+
+    --card: 200 15% 12%;
+    --card-foreground: 0 0% 95%;
+
+    --popover: 200 15% 12%;
+    --popover-foreground: 0 0% 95%;
+
+    --primary: 168 76% 45%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 168 20% 18%;
+    --secondary-foreground: 168 30% 80%;
+
+    --muted: 200 15% 15%;
+    --muted-foreground: 200 10% 60%;
+
+    --accent: 168 30% 20%;
+    --accent-foreground: 168 50% 80%;
+
+    --destructive: 0 62% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 200 15% 20%;
+    --input: 200 15% 20%;
+    --ring: 168 76% 45%;
+
+    --sidebar-background: 168 50% 8%;
+    --sidebar-foreground: 168 10% 95%;
+    --sidebar-primary: 168 76% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 168 40% 15%;
+    --sidebar-accent-foreground: 168 10% 95%;
+    --sidebar-border: 168 30% 15%;
+    --sidebar-ring: 168 76% 50%;
+
+    --success: 142 60% 40%;
+    --success-foreground: 0 0% 100%;
+    --warning: 38 80% 45%;
+    --warning-foreground: 0 0% 100%;
+    --info: 199 70% 50%;
+    --info-foreground: 0 0% 100%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
